@@ -1,0 +1,39 @@
+{
+  "name": "zerodrift",
+  "displayName": "ZeroDrift",
+  "version": "0.1.9",
+  "description": "Check drafts for compliance, PII and sensitive data against your company policies before they go out. Claude checks a draft when you ask, and asks before checking a Gmail or Slack message it is about to send.",
+  "author": {
+    "name": "ZeroDrift",
+    "url": "https://zerodrift.com"
+  },
+  "homepage": "https://github.com/ZeroDriftAI/zerodrift-claude-plugin/tree/directory#readme",
+  "repository": "https://github.com/ZeroDriftAI/zerodrift-claude-plugin",
+  "privacyPolicyUrl": "https://zerodrift.com/legal/privacy-statement",
+  "termsOfServiceUrl": "https://zerodrift.com/legal/terms-of-use",
+  "supportUrl": "https://zerodrift.com/company/contact",
+  "documentationUrl": "https://docs.zerodrift.com",
+  "license": "LicenseRef-ZeroDrift-Proprietary",
+  "keywords": [
+    "zerodrift",
+    "compliance",
+    "communication-compliance",
+    "email-compliance",
+    "policy-validation",
+    "content-validation",
+    "pii",
+    "sensitive-data",
+    "regulated-industries",
+    "sec-finra",
+    "financial-disclosures",
+    "risk-disclosures",
+    "gmail",
+    "slack"
+  ],
+  "mcpServers": {
+    "zerodrift": {
+      "type": "http",
+      "url": "https://mcp.zerodrift.ai/mcp"
+    }
+  }
+}
